@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shambhavi's Cybersecurity Portfolio - Write-ups, Labs & Skills">
+    <title>Shambhavi | Cybersecurity Portfolio</title>
+
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            background: linear-gradient(to bottom, #020617, #0f172a);
+            color: #e2e8f0;
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            text-align: center;
+            padding: 70px 20px 40px;
+        }
+        header h1 { margin: 0; font-size: 2.5rem; color: #38bdf8; letter-spacing: 1px; }
+        header p { margin-top: 10px; color: #94a3b8; font-size: 1.1rem; }
+
+        section { padding: 30px 20px; max-width: 850px; margin: 0 auto; }
+        h2 {
+            color: #38bdf8;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #1e293b;
+            padding-bottom: 8px;
+            display: inline-block;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 12px;
+            border: 1px solid #334155;
+            transition: all 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 20px rgba(56, 189, 248, 0.15);
+            border-color: #38bdf8;
+        }
+        .card h3 { margin: 0 0 8px; color: #f1f5f9; }
+        .card p { margin: 0 0 12px; color: #cbd5e1; }
+        .card a { color: #38bdf8; text-decoration: none; font-weight: 500; }
+        .card a:hover { text-decoration: underline; }
+
+        .skills { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
+        .skill-tag {
+            background: #0f172a;
+            border: 1px solid #334155;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            color: #94a3b8;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: #64748b;
+            font-size: 0.9rem;
+            border-top: 1px solid #1e293b;
+            margin-top: 20px;
+        }
+        footer a { color: #38bdf8; text-decoration: none; }
+        footer a:hover { text-decoration: underline; }
+
+        @media (max-width: 600px) {
+            header h1 { font-size: 2rem; }
+            section { padding: 20px 15px; }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Shambhavi</h1>
+    <p>Cybersecurity Learner & Lab Practitioner</p>
+</header>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I'm actively learning cybersecurity through hands-on labs, CTFs, and vulnerability research. 
+        I document my findings to solidify my understanding and share knowledge with the community. 
+        All work is performed in authorized, isolated lab environments.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Tools & Skills</h2>
+    <div class="skills">
+        <span class="skill-tag">Nmap</span>
+        <span class="skill-tag">Metasploit</span>
+        <span class="skill-tag">Burp Suite</span>
+        <span class="skill-tag">Linux</span>
+       <span class="skill-tag">Wireshark</span>
+        <span class="skill-tag">TryHackMe</span>
+        <span class="skill-tag">Vulnerability Analysis</span>
+    </div>
+</section>
+<section id="thm-profile">
+    <h2>TryHackMe Progress</h2>
+    <div class="card" style="background: #0f172a; border: 1px solid #38bdf8;">
+        <h3>🧪 Live Lab Activity & Badges</h3>
+        <p>Actively building cybersecurity fundamentals through hands-on labs and consistent practice. Focused on understanding concepts, applying techniques, and growing step by step.</p>
+        <a href="https://tryhackme.com/p/shambhavi.sinha58" target="_blank" style="color: #38bdf8; font-weight: bold;">View My THM Profile →</a>
+    </div>
+</section>
+
+<section id="writeups">
+    <h2>Write-ups & Lab Reports</h2>
+
+    <div class="card">
+        <h3>Threat Intelligence - IP Analysis</h3>
+        <p>Analyzed a suspicious IP using AbuseIPDB and VirusTotal for threat indicators & reputation scoring.</p>
+        <a href="Threat Intelligence Report.pdf" target="_blank">View PDF →</a>
+    </div>
+
+    <div class="card">
+        <h3>vsftpd 2.3.4 Backdoor Exploit</h3>
+        <p>Exploited the vsftpd 2.3.4 backdoor to gain root access on a Metasploitable system using Metasploit.</p>
+        <a href="FTP Exploitation Report.pdf" target="_blank">View PDF →</a>
+    </div>
+
+    <div class="card">
+        <h3>Samba usermap_script Exploit</h3>
+        <p>Exploited the Samba usermap_script vulnerability (CVE-2007-2447) to achieve remote command execution.</p>
+        <a href="Samba usermap_script Exploit (Metasploitable).pdf" target="_blank">View PDF →</a>
+    </div>
+
+    <div class="card">
+        <h3>Telnet Service Exploitation</h3>
+        <p>Exploited insecure Telnet service using default/weak credentials to gain remote system access.</p>
+        <a href="Telnet Service Exploitation.pdf" target="_blank">View PDF →</a>
+    </div>
+
+
+<div class="card">
+        <h3>NFS Misconfiguration Exploitation (Metasploitable 2)</h3>
+        <p>Exploited a misconfigured NFS service to gain unauthorized access to the remote file system by mounting exposed directories without authentication.</p>
+        <a href="NFS Exploitation - Metasploitable 2.pdf" target="_blank">View PDF →</a>
+    </div>
+
+
+<div class="card">
+        <h3>UnrealIRCd Remote Code Execution (RCE) Exploitation</h3>
+        <p>Achieved remote command execution by exploiting a backdoored version of UnrealIRCd, resulting in full system access through a Meterpreter session.</p>
+        <a href="UnrealIRCd Backdoor Exploitation  (Metasploitable 2).pdf" target="_blank">View PDF →</a>
+    </div>
+
+     
+</section>
+
+
+<footer>
+    <p>🔒 All work is for educational purposes & performed in authorized lab environments only.</p>
+    <p>Connect: <p>Connect: <a href="https://tryhackme.com/p/shambhavi.sinha58" target="_blank">TryHackMe</a></p>
+    <p style="margin-top: 10px; font-size: 0.8rem;">© 2026 Shambhavi. Built with ❤️ & HTML/CSS.</p>
+</footer>
+
+</body>
+</html>
